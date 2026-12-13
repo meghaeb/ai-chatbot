@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main id="auth" class="card" hidden>
+    <div class="brand-mark" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="auth-heading">
+      <p class="eyebrow">AI CHATBOT</p>
+      <h1>Welcome back</h1>
+      <p>Sign in to continue your conversation.</p>
+    </div>
+    <form id="auth-form">
+      <label>
+        <span>Email address</span>
+        <input id="email" type="email" placeholder="you@example.com" aria-label="Email" required>
+      </label>
+      <label>
+        <span>Password</span>
+        <input id="password" type="password" placeholder="At least 6 characters" aria-label="Password" minlength="6" required>
+      </label>
+      <button type="submit" value="login">Log in <span aria-hidden="true">→</span></button>
+      <button type="submit" value="signup" class="secondary">Create account</button>
+    </form>
+    <p id="auth-error" class="error" role="alert"></p>
+  </main>
+
+  <section id="chat" hidden>
+    <header>
+      <div class="assistant-info">
+        <div class="assistant-avatar" aria-hidden="true"><span></span></div>
+        <div>
+          <strong>AI Assistant</strong>
+          <small><i></i> Online</small>
+        </div>
+      </div>
+      <button id="logout" class="logout" aria-label="Log out" title="Log out">
+        <span>Log out</span>
+      </button>
+    </header>
+    <div id="messages" aria-live="polite"></div>
+    <form id="chat-form">
+      <input id="prompt" placeholder="Ask the AI anything…" aria-label="Your question" autocomplete="off" maxlength="4000" required>
+      <button id="send" aria-label="Send message"><span>Send</span><b aria-hidden="true">↑</b></button>
+    </form>
+  </section>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
